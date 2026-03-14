@@ -1,0 +1,5 @@
+{
+  "name": "Sushi Love Digital Advisor NPS Dashboard",
+  "description": "A dashboard for analyzing customer feedback (NPS) from a Google Sheets CSV export.",
+  "requestFramePermissions": []
+}
